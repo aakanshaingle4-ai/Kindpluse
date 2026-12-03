@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10182d">
+<title>KindPulse AI — Digital Safety Companion</title>
+<style>
+:root{--bg:#0b1020;--panel:#141d33;--panel2:#1a2742;--ink:#f4f7ff;--muted:#aab6d0;--mint:#76e4c2;--blue:#8eb7ff;--pink:#ff9db5;--line:#2a3858;--yellow:#ffd37d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#20335b 0,transparent 32%),var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+header{max-width:1120px;margin:auto;padding:25px 22px 12px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:15px;background:linear-gradient(135deg,var(--mint),var(--blue));display:grid;place-items:center;color:#102037;font-size:23px;font-weight:900}.brand h1{font-size:20px;margin:0;letter-spacing:.2px}.brand small{color:var(--muted)}
+.pill{border:1px solid #34516a;color:var(--mint);border-radius:99px;padding:7px 12px;font-size:12px;white-space:nowrap}
+main{max-width:1120px;margin:auto;padding:12px 22px 60px}.hero{padding:34px 0 25px;max-width:780px}.eyebrow{color:var(--mint);font-size:12px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero h2{font-size:clamp(32px,5vw,54px);line-height:1.06;margin:12px 0}.hero h2 span{color:var(--mint)}.hero p{color:var(--muted);font-size:16px;max-width:650px}.notice{border:1px solid #41506f;background:#18243b;border-radius:14px;padding:12px 15px;color:#dce6ff;font-size:13px;margin:12px 0 24px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:linear-gradient(160deg,rgba(26,39,66,.98),rgba(17,26,46,.98));border:1px solid var(--line);border-radius:20px;padding:21px;box-shadow:0 12px 35px #0002}.wide{grid-column:1/-1}.cardhead{display:flex;align-items:center;gap:12px;margin-bottom:13px}.ico{width:39px;height:39px;border-radius:13px;background:#253858;display:grid;place-items:center;font-size:20px}.card h3{margin:0;font-size:18px}.sub{color:var(--muted);font-size:13px;margin:2px 0 0}label{display:block;font-weight:700;font-size:13px;margin:13px 0 7px}textarea,input{width:100%;background:#0d1629;border:1px solid #354665;color:var(--ink);border-radius:12px;padding:12px 13px;font:inherit;outline:none}textarea{min-height:115px;resize:vertical}textarea:focus,input:focus{border-color:var(--mint);box-shadow:0 0 0 3px #76e4c21c}button{border:0;border-radius:12px;padding:11px 16px;background:var(--mint);color:#102137;font-weight:800;font-size:14px;cursor:pointer;margin-top:12px}button:hover{filter:brightness(1.06)}button.secondary{background:#293b5e;color:var(--ink);border:1px solid #405477}button:disabled{opacity:.6;cursor:wait}.actions{display:flex;gap:9px;flex-wrap:wrap}.result{margin-top:14px;padding:14px;border-radius:13px;background:#0d172b;border:1px solid #30415f;display:none}.result.show{display:block}.result h4{margin:0 0 6px}.muted{color:var(--muted)}.tag{display:inline-block;border-radius:99px;padding:4px 9px;font-size:11px;font-weight:800;margin:2px 5px 5px 0;background:#293b5e;color:#dbe7ff}.tag.low{background:#173d39;color:#9bf0d4}.tag.mid{background:#493c22;color:#ffe0a0}.tag.high{background:#4b2638;color:#ffb5c7}.reply{border:1px solid #354665;border-radius:11px;padding:11px;margin-top:8px;color:#e9efff}.timer{font-size:34px;font-weight:850;color:var(--mint);font-variant-numeric:tabular-nums}.helplines{display:grid;grid-template-columns:1fr 1fr;gap:12px}.help{padding:14px;border-radius:13px;background:#0e192d;border:1px solid #30415f}.help strong{display:block;font-size:19px;color:var(--mint)}.help a{color:var(--blue);text-decoration:none;font-weight:700}.help p{margin:5px 0;color:var(--muted);font-size:13px}.loglist{padding-left:19px;color:#dbe5fb}.loglist li{margin:7px 0}.foot{color:var(--muted);font-size:12px;text-align:center;margin-top:25px}.small{font-size:12px;color:var(--muted)}.safe{color:var(--mint)}.danger{color:var(--pink)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}header{align-items:flex-start}.pill{font-size:11px}.hero{padding-top:25px}.helplines{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><div class="logo">♡</div><div><h1>KindPulse AI</h1><small>Your digital safety companion</small></div></div>
+ <div class="pill">KINDSPACE · JUNIOR</div>
+</header>
+<main>
+ <section class="hero">
+  <div class="eyebrow">Pause · Understand · Respond kindly</div>
+  <h2>A kinder space<br>starts with <span>one choice.</span></h2>
+  <p>Check the tone of a message, find a calm way to respond, and take a pause before sending something you might regret.</p>
+ </section>
+ <div class="notice">💚 <strong>Your safety comes first.</strong> This is a support tool, not a person or an emergency service. If someone is threatening you or you feel unsafe, speak to a trusted adult, parent, teacher or school counsellor.</div>
+
+ <section class="grid">
+  <article class="card">
+   <div class="cardhead"><div class="ico">🔎</div><div><h3>Incoming Message Scanner</h3><p class="sub">Look for possible bullying, exclusion or hurtful tone.</p></div></div>
+   <label for="incoming">Paste the message you received</label>
+   <textarea id="incoming" placeholder="Example: Fine, nobody wanted you in our group anyway."></textarea>
+   <div class="actions"><button id="scanBtn" onclick="scanMessage()">Scan message</button><button class="secondary" onclick="setExample('incoming','Fine, nobody wanted you in our group anyway.')">Try an example</button></div>
+   <div id="scanResult" class="result" aria-live="polite"></div>
+  </article>
+
+  <article class="card">
+   <div class="cardhead"><div class="ico">🕊️</div><div><h3>Calm Reply Coach</h3><p class="sub">Turn a stressful moment into a clear, confident reply.</p></div></div>
+   <label for="replyContext">What happened?</label>
+   <textarea id="replyContext" placeholder="Example: They made fun of my answer in the class group."></textarea>
+   <div class="actions"><button onclick="makeReplies()">Suggest calm replies</button><button class="secondary" onclick="setExample('replyContext','They made fun of my answer in the class group.')">Try an example</button></div>
+   <div id="replyResult" class="result" aria-live="polite"></div>
+  </article>
+
+  <article class="card">
+   <div class="cardhead"><div class="ico">⏸️</div><div><h3>Pause Before You Post</h3><p class="sub">Give yourself a moment before sending an angry draft.</p></div></div>
+   <label for="draft">Your draft</label>
+   <textarea id="draft" placeholder="Write what you are thinking of posting..."></textarea>
+   <div class="actions"><button onclick="coachDraft()">Help me rephrase</button><button class="secondary" onclick="startPause()">Start 20-second pause</button></div>
+   <div id="pauseClock" class="timer" aria-live="polite" style="margin-top:10px"></div>
+   <div id="draftResult" class="result" aria-live="polite"></div>
+  </article>
+
+  <article class="card">
+   <div class="cardhead"><div class="ico">🛡️</div><div><h3>Get support</h3><p class="sub">You do not have to handle online bullying alone.</p></div></div>
+   <div class="helplines">
+    <div class="help"><span class="small">CHILD HELPLINE · INDIA</span><strong>1098</strong><p>For children who need care, protection or help.</p><a href="tel:1098">Call 1098 ↗</a></div>
+    <div class="help"><span class="small">TELE-MANAS · INDIA</span><strong>14416</strong><p>Government mental-health support service.</p><a href="tel:14416">Call 14416 ↗</a></div>
+   </div>
+   <p class="small">If there is immediate danger, contact a trusted adult or local emergency services. A helpline's availability and scope can vary.</p>
+  </article>
+
+  <article class="card wide">
+   <div class="cardhead"><div class="ico">📝</div><div><h3>Private Incident Notes</h3><p class="sub">Make a short note to help explain what happened to a trusted adult.</p></div></div>
+   <label for="incident">What happened? (Keep it factual)</label>
+   <textarea id="incident" placeholder="Write the date, platform, what happened, and how it affected you. Avoid adding passwords or private information."></textarea>
+   <div class="actions"><button onclick="addIncident()">Add note to this page</button><button class="secondary" onclick="downloadLog()">Download notes</button><button class="secondary" onclick="clearLog()">Clear notes</button></div>
+   <div class="notice" style="margin:14px 0 0">🔒 Notes stay in this page while it is open. They are not automatically sent to parents, teachers, or anyone else. Share them yourself with a trusted adult if you choose.</div>
+   <ol id="logList" class="loglist"><li class="muted">No notes added yet.</li></ol>
+  </article>
+
+  <article class="card wide">
+   <div class="cardhead"><div class="ico">✨</div><div><h3>Optional AI connection</h3><p class="sub">Connect Gemini for context-aware suggestions.</p></div></div>
+   <p class="small">The page works in demo mode without an API key. For a private classroom demo, you can enter a Gemini API key below. Do not use this browser-only setup for a public deployment: the key can be exposed to anyone who can inspect the page. A secure server-side backend is needed for a real public app.</p>
+   <label for="apiKey">Gemini API key (optional; kept only in this page's memory)</label>
+   <input id="apiKey" type="password" autocomplete="off" placeholder="Paste API key for this session only">
+   <p class="small">Model: Gemini 2.5 Flash · Never paste real names, phone numbers, addresses or other identifying details into the demo.</p>
+  </article>
+ </section>
+ <p class="foot">KindPulse AI · Student wellbeing prototype · Be kind, be safe, ask for help.</p>
+</main>
+<script>
+let notes=[];
+const $=id=>document.getElementById(id);
+function setExample(id,value){$(id).value=value;}
+function show(id,html){$(id).innerHTML=html;$(id).classList.add('show');}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function localRisk(text){
+ const t=text.toLowerCase();
+ const bullying=['nobody wants you','no one wants you','shut up','you are stupid','you’re stupid','loser','idiot','hate you','go away','you can’t sit','dont invite','don’t invite','excluded','kill yourself'];
+ const threat=['i will hurt','i will find you','threaten','blackmail'];
+ const hits=bullying.filter(x=>t.includes(x));
+ const threatHits=threat.filter(x=>t.includes(x));
+ const exclusion=['nobody wanted you','not invited','leave the group','we made a group without you','you are not welcome'];
+ const sarcasm=['sure, genius','wow, so smart','obviously','as if','whatever'];
+ let level='Low',reason='No clear bullying phrase was detected by this basic demo check.';
+ if(threatHits.length){level='High';reason='This may contain threatening or coercive language. Please show it to a trusted adult.';}
+ else if(hits.length||exclusion.some(x=>t.includes(x))||sarcasm.some(x=>t.includes(x))){level='Needs a closer look';reason='The wording may be hurtful, insulting, sarcastic or socially excluding. Context matters.';}
+ return {level,reason};
+}
+async function askGemini(prompt){
+ const key=$('apiKey').value.trim(); if(!key)return null;
+ const response=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key='+encodeURIComponent(key),{
+  method:'POST',headers:{'Content-Type':'application/json'},
+  body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{temperature:.35,maxOutputTokens:500}})
+ });
+ if(!response.ok)throw new Error('AI request failed. Check the key or connection.');
+ const data=await response.json();return data.candidates?.[0]?.content?.parts?.map(p=>p.text||'').join('\n')||'No suggestion returned.';
+}
+async function scanMessage(){
+ const text=$('incoming').value.trim();if(!text){show('scanResult','Please paste a message first.');return;}
+ const b=$('scanBtn');b.disabled=true;b.textContent='Checking…';
+ try{
+  const ai=await askGemini('You are KindPulse, a careful digital-safety coach for students aged 11–14. Assess this message for possible bullying, exclusion, threats or sarcasm. Do not overstate certainty. Return: Risk level (Low / Needs a closer look / High), Why (one short sentence), Safe next step (one sentence). Never diagnose people or encourage retaliation. If there is a threat, advise showing a trusted adult. Message: '+text);
+  if(ai)show('scanResult','<h4>AI tone check</h4><p>'+esc(ai).replace(/\n/g,'<br>')+'</p><span class="tag">Context matters</span>');
+  else {const r=localRisk(text);const cls=r.level==='Low'?'low':r.level==='High'?'high':'mid';show('scanResult','<h4>Demo scan</h4><span class="tag '+cls+'">'+r.level+'</span><p>'+esc(r.reason)+'</p><p class="muted">This simple offline check can miss sarcasm and context. It is not a reliable bullying detector.</p><p><strong>Next step:</strong> Save the message if safe to do so, and talk to a trusted adult if it keeps happening or feels threatening.</p>');}
+ }catch(e){show('scanResult','<p class="danger">'+esc(e.message)+'</p>');}
+ finally{b.disabled=false;b.textContent='Scan message';}
+}
+async function makeReplies(){
+ const context=$('replyContext').value.trim();if(!context){show('replyResult','Tell me briefly what happened first.');return;}
+ try{
+  const ai=await askGemini('You are a kind, age-appropriate coach for students aged 11–14. Based on this situation, suggest exactly two short, calm, confident replies. Do not blame, insult, threaten or pressure the student to respond. Include one option that sets a boundary and one that asks for clarification. Situation: '+context);
+  if(ai)show('replyResult','<h4>Two calm options</h4><div class="reply">'+esc(ai).replace(/\n/g,'<br>')+'</div>');
+  else show('replyResult','<h4>Try one of these</h4><div class="reply">“That comment hurt my feelings. Please don’t speak to me that way.”</div><div class="reply">“I’m not sure what you meant. Can we clear this up calmly?”</div><p class="small">You do not have to reply. It is okay to step away and ask an adult for help.</p>');
+ }catch(e){show('replyResult','<p class="danger">'+esc(e.message)+'</p>');}
+}
+async function coachDraft(){
+ const draft=$('draft').value.trim();if(!draft){show('draftResult','Write your draft first.');return;}
+ try{
+  const ai=await askGemini('You are KindPulse, a calm and supportive writing coach for ages 11–14. Rewrite this angry draft as a respectful, clear message that expresses feelings and sets a boundary. Give one version only. Do not make it submissive or encourage sending it immediately. Draft: '+draft);
+  if(ai)show('draftResult','<h4>A calmer version</h4><div class="reply">'+esc(ai).replace(/\n/g,'<br>')+'</div><p class="small">Read it again after your pause. You can also choose not to send anything.</p>');
+  else {let calm=draft.replace(/\b(you are|you're)\b/gi,'I feel you are').replace(/\b(hate|stupid|idiot|shut up)\b/gi,'feel upset about this');show('draftResult','<h4>Pause and try this structure</h4><div class="reply">“I felt upset by what happened. Please speak to me respectfully. I would like to sort this out calmly.”</div><p class="small">Your original draft has not been sent or shared.</p>');}
+ }catch(e){show('draftResult','<p class="danger">'+esc(e.message)+'</p>');}
+}
+let pauseInterval=null;
+function startPause(){clearInterval(pauseInterval);let n=20;$('pauseClock').textContent=n+'s';pauseInterval=setInterval(()=>{n--;$('pauseClock').textContent=n>0?n+'s':'Take a breath. You can choose what to do next.';if(n<=0)clearInterval(pauseInterval);},1000);}
+function addIncident(){const v=$('incident').value.trim();if(!v){alert('Write a short note first.');return;}notes.push({time:new Date().toLocaleString(),text:v});$('incident').value='';renderNotes();}
+function renderNotes(){$('logList').innerHTML=notes.length?notes.map((n,i)=>'<li><strong>'+esc(n.time)+'</strong><br>'+esc(n.text)+'</li>').join(''):'<li class="muted">No notes added yet.</li>';}
+function downloadLog(){if(!notes.length){alert('There are no notes to download yet.');return;}const body='KindPulse AI — Private Incident Notes\n\n'+notes.map((n,i)=>(i+1)+'. '+n.time+'\n'+n.text).join('\n\n');const blob=new Blob([body],{type:'text/plain'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='kindpulse-notes.txt';a.click();URL.revokeObjectURL(url);}
+function clearLog(){if(confirm('Clear all notes from this page?')){notes=[];renderNotes();}}
+</script>
+</body>
+</html>
